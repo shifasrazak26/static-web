@@ -5,7 +5,7 @@ pipeline {
 
         stage('Clone') {
             steps {
-                git 'https://github.com/shifasrazak26/your-repo-index.html.git'
+                git 'https://github.com/shifasrazak26/static-web.git'
             }
         }
 
