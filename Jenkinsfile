@@ -3,15 +3,15 @@ pipeline {
 
     stages {
 
-        stage('Clone') {
+        stage('Build') {
             steps {
-                git 'https://github.com/shifasrazak26/static-web.git'
+                echo 'Building static website...'
             }
         }
 
         stage('Deploy') {
             steps {
-                echo 'Building and deploying website...'
+                echo 'Deploy step running...'
             }
         }
     }
